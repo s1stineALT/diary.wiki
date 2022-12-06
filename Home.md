@@ -7,7 +7,7 @@ teacher taken my phone
 i have 2fa on every single account i have  
 
 ### note pls
-never bet an asian football club to win in world cup
+all posts are vietnamese!!!
 
 ### goals
 can do pushups (i'm too weak)  
